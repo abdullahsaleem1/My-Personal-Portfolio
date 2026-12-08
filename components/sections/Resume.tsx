@@ -4,14 +4,13 @@ import { motion } from 'framer-motion';
 import { experienceData, educationData } from '@/lib/portfolio-data';
 import { FaDownload } from 'react-icons/fa';
 
-const year = (value: string) => new Date(value).getFullYear();
+const monthYear = (value: string) =>
+  new Date(value).toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
 
 const formatRange = (start: string, end: string | undefined, current: boolean) => {
-  const startYear = year(start);
-  const endYear = end ? year(end) : startYear;
-  if (current) return `${startYear} - Present`;
-  if (startYear === endYear) return `${startYear}`;
-  return `${startYear} - ${endYear}`;
+  const startLabel = monthYear(start);
+  if (current) return `${startLabel} – Present`;
+  return end ? `${startLabel} – ${monthYear(end)}` : startLabel;
 };
 
 type ResumeItem = {
@@ -65,7 +64,7 @@ export default function Resume() {
 
   const educationItems: ResumeItem[] = educationData.map((edu) => ({
     date: formatRange(edu.startDate, edu.endDate, edu.current),
-    title: `${edu.degree} — ${edu.field}`,
+    title: `${edu.degree} in ${edu.field}`,
     role: edu.institution,
     location: 'Defence Road, Lahore',
     description: edu.description,

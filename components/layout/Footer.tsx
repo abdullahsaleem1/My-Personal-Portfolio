@@ -35,7 +35,7 @@ export default function Footer() {
                   key={link.key}
                   href={link.href}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="me noopener noreferrer"
                   className="w-12 h-12 rounded-full bg-white/10 text-white hover:bg-clark-gold hover:text-black no-underline flex items-center justify-center transition-all duration-300"
                   aria-label={link.label}
                 >

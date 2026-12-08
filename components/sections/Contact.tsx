@@ -148,8 +148,12 @@ export default function Contact() {
               <p className="text-[28px] sm:text-[35px] font-bold text-black">
                 Let&apos;s discuss your Project
               </p>
-              <p className="text-sm sm:text-base text-gray-500 pt-3">
+              <p className="text-sm sm:text-base text-gray-500 pt-3 text-justify">
                 {contactData.subtitle}
+              </p>
+              <p className="mt-4 flex items-start gap-2 text-sm text-gray-600">
+                <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-emerald-500" />
+                <span className="text-justify">{contactData.responseNote}</span>
               </p>
 
               <div className="mt-8 space-y-2">
@@ -167,7 +171,7 @@ export default function Contact() {
                       key={link.key}
                       href={link.href}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="me noopener noreferrer"
                       className="w-11 h-11 rounded-full border border-gray-200 text-clark-gold-dark hover:bg-clark-gold hover:text-black hover:border-clark-gold no-underline flex items-center justify-center transition-all duration-300"
                       aria-label={link.label}
                     >

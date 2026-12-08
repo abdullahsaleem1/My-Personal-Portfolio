@@ -1,0 +1,73 @@
+---
+title: "Commerce Sync: Event-Driven Commerce Integration"
+tagline: Order and inventory synchronization across Shopify, WooCommerce, and multiple warehouses
+description: Engineered an event-driven integration that syncs commerce platforms with PostgreSQL inventory, handling webhook validation, concurrency-safe reservations, shipping quotes, and Slack alerts across 13 n8n workflows.
+stack: [TypeScript, n8n, PostgreSQL, Fastify, Docker]
+tags: [TypeScript, Integrations, Automation, Backend]
+status: live
+featured: true
+github: https://github.com/abdullahsaleem1
+date: 2024-10-01
+---
+
+## The Problem
+
+Merchants selling through Shopify and WooCommerce need one accurate inventory picture across several warehouses. Without reliable synchronization, two storefronts can sell the same unit, shipping quotes drift out of date, and operations teams only learn about failures after customers are affected.
+
+## My Role
+
+I engineered Commerce Sync as part of the MXT Solutions team, owning the integration logic end-to-end:
+
+- Connected Shopify and WooCommerce webhooks to a PostgreSQL inventory system
+- Designed concurrency-safe inventory reservations across multiple warehouses
+- Integrated Shippo for shipping quotes and Slack for operational alerts
+- Built 13 n8n workflows to orchestrate the end-to-end sync
+- Added API, integration, and browser tests running in GitHub Actions
+
+## Technical Decisions
+
+### Webhooks Over Polling
+
+Commerce events happen when they happen. Webhook-driven ingestion keeps stock levels close to real time and avoids the rate limits and wasted requests of polling every store on a schedule.
+
+### Concurrency-Safe Reservations
+
+The hardest part of inventory is two orders arriving at once. Reservations are handled so that concurrent webhooks cannot oversell a warehouse: stock checks and decrements are atomic, and failed reservations roll back cleanly with clear failure handling.
+
+### 13 n8n Workflows
+
+Rather than one monolithic integration, the sync is split into focused n8n workflows: ingestion, validation, reservation, shipping quotes, notifications, and reconciliation. Each workflow can be retried, monitored, and changed independently.
+
+## Architecture
+
+```
+commerce-sync/
+├── webhooks/            # Shopify + WooCommerce ingestion and validation
+├── inventory/           # PostgreSQL reservations per warehouse
+├── integrations/        # Shippo shipping quotes, Slack alerts
+├── workflows/           # 13 n8n orchestration workflows
+└── tests/               # API, integration, and browser tests
+```
+
+## Hardest Challenge
+
+**Challenge**: Keeping inventory correct when multiple warehouse webhooks arrive concurrently and some deliveries fail partway through.
+
+**Solution**:
+I made reservations atomic and idempotent, validated webhook payloads before touching stock, and designed explicit failure handling so a failed step releases its reservation instead of silently locking inventory. Retries and alerts surface problems before they reach customers.
+
+## Results
+
+- **Two platforms synced**: Shopify and WooCommerce into one inventory source of truth
+- **Multi-warehouse reservations** that are safe under concurrent orders
+- **Shipping quotes** through Shippo and **Slack alerts** for operations
+- **13 n8n workflows** orchestrating ingestion, sync, and notifications
+- **Automated testing** across API, integration, and browser layers in GitHub Actions
+- A sanitized public version is available on GitHub
+
+## What I Learned
+
+1. **Concurrency is the real inventory problem**: atomic reservations beat optimistic stock checks
+2. **Idempotency is mandatory**: webhooks retry, so every handler must tolerate duplicates
+3. **Failure paths deserve design**: releasing reservations correctly is as important as taking them
+4. **Small workflows scale better than one giant one**: focused n8n jobs are easier to observe and repair

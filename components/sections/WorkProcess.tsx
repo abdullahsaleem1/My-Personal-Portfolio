@@ -8,7 +8,7 @@ const serviceData = [
     id: 1,
     title: 'Research',
     description:
-      'I begin every project with thorough research — understanding requirements, studying the domain, and identifying the best tools.',
+      'I begin every project with thorough research, understanding requirements, studying the domain, and identifying the best tools.',
     icon: Search,
   },
   {
@@ -63,7 +63,7 @@ export default function WorkProcess() {
                   <Icon strokeWidth={1.5} size={60} />
                 </span>
                 <h3>{service.title}</h3>
-                <p className="mt-5 text-sm leading-relaxed">
+                <p className="mt-5 text-sm leading-relaxed text-justify">
                   {service.description}
                 </p>
               </motion.div>

@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { heroData, socialLinks } from '@/lib/portfolio-data';
-import { FaGithub, FaLinkedin, FaGlobe, FaEnvelope, FaWhatsapp, FaFacebookF, FaInstagram } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaGlobe, FaEnvelope, FaWhatsapp, FaFacebookF, FaInstagram, FaDownload } from 'react-icons/fa';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -17,9 +17,9 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 };
 
 const informationSummaryData = [
-  { id: 1, title: 'Internships', description: '2' },
-  { id: 2, title: 'Projects Completed', description: '6+' },
-  { id: 3, title: 'Technologies', description: '15+' },
+  { id: 1, title: 'Years Experience', description: '3+' },
+  { id: 2, title: 'Projects Shipped', description: '6+' },
+  { id: 3, title: 'Technologies', description: '20+' },
 ];
 
 export default function Hero() {
@@ -41,13 +41,13 @@ export default function Hero() {
       >
         <div className="relative">
           <div className="absolute -inset-3 border-2 border-clark-gold rounded-full opacity-40" />
-          <div className="w-56 h-56 sm:w-72 sm:h-72 lg:w-80 lg:h-80 overflow-hidden rounded-full border-4 border-black shadow-2xl">
+          <div className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-80 lg:h-80 overflow-hidden rounded-full border-4 border-black shadow-2xl">
             <Image
               src="/abdullah-photo.jpeg"
-              alt="Abdullah Saleem"
-              width={320}
-              height={320}
-              className="w-full h-full object-cover object-[center_top]"
+              alt="Abdullah Saleem, Full Stack Software Engineer"
+              fill
+              sizes="(max-width: 640px) 224px, (max-width: 1024px) 288px, 320px"
+              className="object-cover object-[center_top]"
               priority
             />
           </div>
@@ -62,8 +62,12 @@ export default function Hero() {
         className="w-full flex flex-col items-center lg:items-start text-center lg:text-left lg:w-1/2 order-2 lg:order-1"
       >
         <div className="w-full">
-          <span className="block text-clark-gold uppercase tracking-[3px] text-sm font-medium mb-2">
-            Hello!
+          <span className="inline-flex items-center gap-2 rounded-full border border-clark-gold/30 bg-clark-gold/10 px-4 py-1.5 text-clark-gold uppercase tracking-[2px] text-[11px] sm:text-xs font-semibold mb-4">
+            <span className="relative flex h-2 w-2">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+            </span>
+            {heroData.status}
           </span>
           <h1 className="text-4xl sm:text-5xl xl:text-6xl font-bold w-full text-white leading-tight">
             I&apos;m <span className="text-clark-gold">{heroData.name}</span>
@@ -71,21 +75,29 @@ export default function Hero() {
           <h2 className="text-xl sm:text-2xl font-light text-white/80 mt-4">
             {heroData.role}
           </h2>
-          <p className="text-sm lg:text-base my-6 text-white/60 leading-relaxed max-w-xl">
+          <p className="text-sm lg:text-base my-6 text-white/60 leading-relaxed max-w-xl text-justify">
             Based in Lahore, Pakistan. {heroData.summary}
           </p>
           <div className="flex flex-wrap gap-4 justify-center lg:justify-start">
-            <Link
+            <a
               className="btn-clark-gold px-8 py-3"
-              href="/#contact"
+              href={heroData.primaryCta.href}
+              download
             >
-              Hire me
-            </Link>
+              <FaDownload className="w-4 h-4" />
+              {heroData.primaryCta.label}
+            </a>
             <Link
               className="btn-clark-outline-white px-8 py-3"
-              href="/#projects"
+              href={heroData.secondaryCta.href}
             >
-              My works
+              {heroData.secondaryCta.label}
+            </Link>
+            <Link
+              className="inline-flex items-center justify-center px-2 py-3 text-sm font-semibold uppercase tracking-[2px] text-white/60 hover:text-clark-gold no-underline transition-colors"
+              href={heroData.tertiaryCta.href}
+            >
+              {heroData.tertiaryCta.label}
             </Link>
           </div>
         </div>
@@ -119,7 +131,7 @@ export default function Hero() {
                 key={link.key}
                 href={link.href}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="w-12 h-12 rounded-full border border-white/20 text-white hover:bg-clark-gold hover:text-black hover:border-clark-gold no-underline flex items-center justify-center transition-all duration-300"
                 aria-label={link.label}
               >

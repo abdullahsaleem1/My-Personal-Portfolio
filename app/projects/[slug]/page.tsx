@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { MDXRemote } from 'next-mdx-remote/rsc';
 import { getProject, getAllProjects } from '@/lib/projects';
+import { SITE_URL, breadcrumbSchema, projectSchema } from '@/lib/seo';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import Link from 'next/link';
@@ -23,6 +24,20 @@ export async function generateMetadata({
   return {
     title: project.title,
     description: project.tagline,
+    alternates: { canonical: `/projects/${slug}` },
+    openGraph: {
+      type: 'article',
+      title: project.title,
+      description: project.tagline,
+      url: `${SITE_URL}/projects/${slug}`,
+      publishedTime: project.date,
+      tags: project.tags,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: project.title,
+      description: project.tagline,
+    },
   };
 }
 
@@ -39,6 +54,22 @@ export default async function CaseStudyPage({
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(projectSchema(project)) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            breadcrumbSchema([
+              { name: 'Home', url: SITE_URL },
+              { name: 'Projects', url: `${SITE_URL}/projects` },
+              { name: project.title, url: `${SITE_URL}/projects/${slug}` },
+            ])
+          ),
+        }}
+      />
       <Navbar />
       <main className="pt-20">
         <article className="py-16 px-4 sm:px-6">
@@ -56,7 +87,7 @@ export default async function CaseStudyPage({
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-heading mb-4 tracking-tight">
                 {project.title}
               </h1>
-              <p className="text-lg text-body-text mb-8">{project.tagline}</p>
+              <p className="text-lg text-body-text mb-8 text-justify">{project.tagline}</p>
 
               {/* Meta */}
               <div className="flex flex-wrap gap-6 mb-8 pb-8 border-b border-gray-200">
@@ -105,7 +136,7 @@ export default async function CaseStudyPage({
             </div>
 
             {/* Content */}
-            <div className="prose prose-slate max-w-none mb-20">
+            <div className="prose prose-slate max-w-none mb-20 text-justify">
               <MDXRemote source={project.content} />
             </div>
 

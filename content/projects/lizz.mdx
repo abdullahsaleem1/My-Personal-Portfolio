@@ -1,0 +1,74 @@
+---
+title: "Lizz: AI-Assisted Email Operations"
+tagline: Email classification and AI reply drafting with a human-in-the-loop approval workflow
+description: Built an AI-assisted email operations product that classifies incoming messages and drafts replies for human approval, using Next.js, Prisma, Redis, BullMQ, OpenAI, and Gemini.
+stack: [Next.js, React, TypeScript, Prisma, Redis, BullMQ, Zod, OpenAI, Gemini]
+tags: [TypeScript, AI, Full-stack, Automation]
+status: live
+featured: true
+github: https://github.com/abdullahsaleem1
+date: 2025-09-01
+---
+
+## The Problem
+
+Support and operations teams spend hours triaging inbound email, deciding what each message is about, and writing replies from scratch. Fully automated responses are risky: a wrong answer can damage a customer relationship, so teams need AI speed without giving up human control.
+
+## My Role
+
+I built Lizz end-to-end across the frontend, backend, and AI workflow layer:
+
+- Built the product interface in Next.js, React, and TypeScript
+- Developed backend processing with Prisma, Redis, BullMQ, and Zod
+- Integrated model APIs for classification and reply drafting
+- Enforced human review of every AI-generated reply before it is sent
+
+## Technical Decisions
+
+### Why Human-in-the-Loop?
+
+The product classifies each message and drafts a reply, but never sends it automatically. A reviewer approves or edits the draft first. This keeps the speed of AI drafting while preserving accountability for anything that reaches a customer.
+
+### Background Processing with BullMQ and Redis
+
+Classifying messages and generating drafts are slow, failure-prone operations. Moving them onto a Redis-backed BullMQ queue keeps the request path fast and lets jobs retry independently instead of blocking the user interface.
+
+### Validated AI I/O with Zod
+
+Model output is untrusted input. Zod schemas validate the structured payloads returned by the AI workflow so malformed or unexpected responses fail loudly instead of corrupting downstream state.
+
+## Architecture
+
+```
+lizz/
+├── app/                 # Next.js routes and UI
+├── components/          # Inbox, message, and draft review UI
+├── lib/
+│   ├── ai/              # Classification and reply-drafting workflows
+│   ├── queues/          # BullMQ workers backed by Redis
+│   └── validation/      # Zod schemas for AI payloads
+├── prisma/              # Database schema and migrations
+└── tests/               # Vitest unit + Playwright end-to-end tests
+```
+
+## Hardest Challenge
+
+**Challenge**: Making AI output dependable enough to place in front of a reviewer without eroding trust.
+
+**Solution**:
+I treated every model response as untrusted data, validating it with Zod schemas, keeping classification and drafting as separate steps, and forcing an explicit approval action before any reply is sent. Backend-driven updates keep the review queue in sync as jobs complete.
+
+## Results
+
+- **AI-assisted triage** that classifies messages and drafts replies
+- **Human approval enforced** before any reply leaves the system
+- **Queue-based processing** with Prisma, Redis, BullMQ, and Zod
+- **Automated coverage** with Vitest and Playwright tests
+- A sanitized public version is available on GitHub
+
+## What I Learned
+
+1. **AI products need guardrails**: validation and approval matter more than model choice
+2. **Queues are architecture, not an afterthought**: slow AI calls belong off the request path
+3. **Untrusted output is the default**: schema validation catches model drift early
+4. **Human-in-the-loop is a feature**: reviewers make AI assistance trustworthy

@@ -1,0 +1,87 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lizz AI-assisted email operations">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141414" />
+      <stop offset="100%" stop-color="#222222" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffbd39" />
+      <stop offset="100%" stop-color="#ffd97a" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)" />
+
+  <!-- app window -->
+  <rect x="90" y="90" width="1020" height="500" rx="18" fill="#161616" stroke="#2e2e2e" stroke-width="2" />
+  <rect x="90" y="90" width="1020" height="58" rx="18" fill="#202020" />
+  <rect x="90" y="120" width="1020" height="28" fill="#202020" />
+  <circle cx="124" cy="119" r="7" fill="#3a3a3a" />
+  <circle cx="148" cy="119" r="7" fill="#3a3a3a" />
+  <circle cx="172" cy="119" r="7" fill="#3a3a3a" />
+  <text x="210" y="126" font-size="19" font-family="sans-serif" font-weight="600" fill="#ffffff">Lizz — Inbox</text>
+  <text x="1000" y="126" font-size="16" font-family="monospace" fill="#7fd07f">● AI assistant on</text>
+
+  <!-- sidebar -->
+  <rect x="90" y="148" width="250" height="442" fill="#121212" />
+  <rect x="116" y="178" width="198" height="42" rx="8" fill="#ffbd39" />
+  <text x="136" y="205" font-size="17" font-family="sans-serif" font-weight="700" fill="#111">Inbox · 24</text>
+  <text x="136" y="260" font-size="16" font-family="sans-serif" fill="#9a9a9a">Needs review · 6</text>
+  <text x="136" y="302" font-size="16" font-family="sans-serif" fill="#9a9a9a">Approved · 18</text>
+  <text x="136" y="344" font-size="16" font-family="sans-serif" fill="#9a9a9a">Classified</text>
+  <text x="136" y="386" font-size="16" font-family="sans-serif" fill="#9a9a9a">Settings</text>
+
+  <!-- inbox list -->
+  <rect x="340" y="162" width="250" height="96" rx="10" fill="#1d1d1d" stroke="#ffbd39" stroke-width="2" />
+  <text x="360" y="190" font-size="15" font-family="sans-serif" font-weight="700" fill="#ffffff">Refund request</text>
+  <text x="360" y="214" font-size="13" font-family="sans-serif" fill="#9a9a9a">Billing · High priority</text>
+  <text x="360" y="238" font-size="13" font-family="monospace" fill="#ffbd39">Draft ready</text>
+
+  <rect x="340" y="272" width="250" height="96" rx="10" fill="#181818" stroke="#2a2a2a" stroke-width="1.5" />
+  <text x="360" y="300" font-size="15" font-family="sans-serif" font-weight="700" fill="#d6d6d6">Partnership inquiry</text>
+  <text x="360" y="324" font-size="13" font-family="sans-serif" fill="#9a9a9a">Sales · Normal</text>
+  <text x="360" y="348" font-size="13" font-family="monospace" fill="#7fd07f">Classified</text>
+
+  <rect x="340" y="382" width="250" height="96" rx="10" fill="#181818" stroke="#2a2a2a" stroke-width="1.5" />
+  <text x="360" y="410" font-size="15" font-family="sans-serif" font-weight="700" fill="#d6d6d6">Order status</text>
+  <text x="360" y="434" font-size="13" font-family="sans-serif" fill="#9a9a9a">Support · Normal</text>
+  <text x="360" y="458" font-size="13" font-family="monospace" fill="#7fd07f">Classified</text>
+
+  <rect x="340" y="492" width="250" height="80" rx="10" fill="#181818" stroke="#2a2a2a" stroke-width="1.5" />
+  <text x="360" y="520" font-size="15" font-family="sans-serif" font-weight="700" fill="#d6d6d6">Feature question</text>
+  <text x="360" y="544" font-size="13" font-family="sans-serif" fill="#9a9a9a">Product · Low</text>
+
+  <!-- AI draft panel -->
+  <rect x="612" y="162" width="470" height="410" rx="12" fill="#151515" stroke="#2e2e2e" stroke-width="2" />
+  <circle cx="648" cy="198" r="13" fill="#ffbd39" />
+  <text x="672" y="204" font-size="17" font-family="sans-serif" font-weight="700" fill="#ffbd39">AI Draft Reply</text>
+  <text x="1030" y="204" font-size="13" font-family="monospace" fill="#7fd07f" text-anchor="end">Gemini · OpenAI</text>
+
+  <rect x="636" y="230" width="422" height="1" fill="#2e2e2e" />
+
+  <text x="636" y="270" font-size="14" font-family="sans-serif" font-weight="600" fill="#9a9a9a">TO</text>
+  <text x="690" y="270" font-size="14" font-family="sans-serif" fill="#ffffff">customer@example.com</text>
+  <text x="636" y="304" font-size="14" font-family="sans-serif" font-weight="600" fill="#9a9a9a">SUBJECT</text>
+  <text x="720" y="304" font-size="14" font-family="sans-serif" fill="#ffffff">Re: Refund request</text>
+
+  <rect x="636" y="326" width="422" height="150" rx="8" fill="#1b1b1b" />
+  <text x="656" y="358" font-size="14" font-family="sans-serif" fill="#c8c8c8">Hi Alex,</text>
+  <text x="656" y="386" font-size="14" font-family="sans-serif" fill="#c8c8c8">Thanks for reaching out. I&apos;ve checked your order</text>
+  <text x="656" y="410" font-size="14" font-family="sans-serif" fill="#c8c8c8">and approved the refund. It should appear within</text>
+  <text x="656" y="434" font-size="14" font-family="sans-serif" fill="#c8c8c8">3–5 business days.</text>
+  <text x="656" y="462" font-size="13" font-family="monospace" fill="#7fd07f">— drafted from order + policy context</text>
+
+  <!-- approval controls -->
+  <rect x="636" y="496" width="196" height="48" rx="24" fill="#ffbd39" />
+  <text x="734" y="526" font-size="16" font-family="sans-serif" font-weight="700" fill="#111" text-anchor="middle">Approve &amp; send</text>
+  <rect x="852" y="496" width="206" height="48" rx="24" fill="none" stroke="#4a4a4a" stroke-width="2" />
+  <text x="955" y="526" font-size="16" font-family="sans-serif" font-weight="600" fill="#c8c8c8" text-anchor="middle">Edit draft</text>
+
+  <!-- human in the loop badge -->
+  <g transform="translate(612 60)">
+    <rect x="0" y="0" width="330" height="46" rx="23" fill="#1f2a20" stroke="#7fd07f" stroke-width="2" />
+    <circle cx="28" cy="23" r="10" fill="none" stroke="#7fd07f" stroke-width="3" />
+    <path d="M 22 23 L 27 28 L 35 18" fill="none" stroke="#7fd07f" stroke-width="3" stroke-linecap="round" />
+    <text x="52" y="29" font-size="15" font-family="monospace" fill="#7fd07f">Human approval required</text>
+  </g>
+</svg>

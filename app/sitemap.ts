@@ -1,7 +1,8 @@
 import { MetadataRoute } from 'next';
 import { getAllProjects } from '@/lib/projects';
+import { SITE_URL } from '@/lib/seo';
 
-const BASE_URL = 'https://abdullahsaleem.vercel.app';
+const BASE_URL = SITE_URL;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const projects = getAllProjects();

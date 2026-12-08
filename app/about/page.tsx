@@ -6,7 +6,8 @@ import Profile from '@/components/sections/Profile';
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Learn about Abdullah Saleem, his journey, skills, and experience in software engineering.',
+    'Learn about Abdullah Saleem, a full stack software engineer building business applications, ERP systems, and AI-enabled products.',
+  alternates: { canonical: '/about' },
 };
 
 export default function AboutPage() {
@@ -14,6 +15,7 @@ export default function AboutPage() {
     <>
       <Navbar />
       <main className="pt-24">
+        <h1 className="sr-only">About Abdullah Saleem</h1>
         <Profile />
       </main>
       <Footer />
