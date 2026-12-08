@@ -1,0 +1,41 @@
+# Abdullah Saleem
+
+> Abdullah Saleem is a Full Stack Software Engineer based in Lahore, Pakistan with 3+ years of experience building business applications, ERP systems, API integrations, and AI-enabled products.
+
+## Profile
+
+- Name: Abdullah Saleem
+- Role: Full Stack Software Engineer
+- Location: Lahore, Pakistan
+- Experience: 3+ years
+- Availability: Open to full-time remote roles with UK and US time-zone overlap
+- Email: iamabdullahsaleem1@gmail.com
+- Phone: +92 325 9733970
+- Portfolio: https://abdullahsaleem.vercel.app
+- GitHub: https://github.com/abdullahsaleem1
+- LinkedIn: https://www.linkedin.com/in/abdullah-saleem-8707b0403
+
+## Core Skills
+
+TypeScript, JavaScript, Python, SQL, React, Next.js, Angular, Node.js, Express, Fastify, Flask, Prisma, PostgreSQL, MySQL, Redis, BullMQ, n8n, OpenAI API, Gemini API, Vapi, Docker, AWS, Google Cloud, Vercel, GitHub Actions, Vitest, Playwright, Jasmine, Karma.
+
+## Experience
+
+- NeuralHub, AI Engineer (September 2026 to Present, Remote US): builds and deploys AI voice agents for healthcare clients, including a live Vapi-powered agent that automates hospital appointment booking.
+- Parallax Labs, Full Stack Software Engineer (January 2026 to September 2026, Remote Contract): developed four finance modules for Aster ERP using Angular, TypeScript, NgRx, and RxJS.
+- Bitbash, Full Stack and AI Engineer (March 2025 to September 2025, Lahore Hybrid): built Lizz, an AI-assisted email operations product with Next.js, Prisma, Redis, and BullMQ.
+- MXT Solutions, Full Stack Developer and Automation Engineer (April 2024 to October 2024, Lahore Onsite): developed six Meridian ERP modules and engineered Commerce Sync, an event-driven Shopify and WooCommerce integration across 13 n8n workflows.
+- Inceptech Solutions, Full Stack Developer (February 2023 to March 2024, Lahore Onsite): built Python and Flask REST APIs and booking interfaces for e-commerce, bookstore, and travel applications.
+
+## Education
+
+- Bachelor of Science in Software Engineering, University of Lahore, September 2022 to July 2026.
+
+## Selected Projects
+
+- Lizz: AI-assisted email operations product that classifies messages and drafts replies for human approval. Stack: Next.js, React, TypeScript, Prisma, Redis, BullMQ, Zod, OpenAI, Gemini.
+- Commerce Sync: event-driven order and inventory integration for Shopify and WooCommerce with multi-warehouse reservations, Shippo shipping quotes, and Slack alerts. Stack: TypeScript, n8n, PostgreSQL, Fastify, Docker.
+- Distributed Inventory and Order Management System: production-grade FastAPI backend with Domain-Driven Design, OAuth2.0, CQRS, and distributed tracing. Stack: Python, FastAPI, PostgreSQL, SQLAlchemy, Docker.
+- Smart Vehicle Identification System: computer vision system for real-time vehicle detection and classification. Stack: Python, OpenCV, TensorFlow.
+- TailorConnect: mobile marketplace connecting customers with local tailors and designers. Stack: React Native, Expo, Node.js, Express, MongoDB, Socket.io.
+- Online Book Store E-Commerce Platform: full-stack store with a normalized relational schema and JWT-secured role-based access. Stack: Python, Flask, SQLAlchemy, SQL.

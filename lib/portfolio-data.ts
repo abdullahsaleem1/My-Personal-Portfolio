@@ -55,26 +55,32 @@ export const socialLinks = [
 ];
 
 export const heroData = {
-  status: 'Available for opportunities',
+  status: 'Open to full-time remote roles',
   name: 'Abdullah Saleem',
-  role: 'Software Engineer',
+  role: 'Full Stack Software Engineer',
   summary:
-    "Final-Semester Software Engineering Student Building Backend Systems and Automation Tools with Python. I've Reverse-Engineered private APIs, shipped Production Discord Bots, and Automated away ~80% of Manual Workflows — Currently working on my AI-Driven Vehicle Surveillance FYP.",
-  primaryCta: { label: 'View Projects', href: '/#projects' },
-  secondaryCta: { label: 'Download CV', href: '/resume/Abdullah_Saleem_CV.pdf' },
+    'Full-stack engineer with 3+ years of experience building business applications, ERP systems, API integrations, and AI-enabled products. I ship with TypeScript, React, Next.js, Angular, Node.js, and Python. My work spans event-driven integrations, concurrency-safe inventory, and automated testing. Available for full-time remote work with UK and US time-zone overlap.',
+  primaryCta: { label: 'Download CV', href: '/resume/Abdullah_Saleem_CV.pdf' },
+  secondaryCta: { label: 'Hire me', href: '/#contact' },
+  tertiaryCta: { label: 'View Projects', href: '/#projects' },
 };
 
 export const aboutData = {
   title: 'Who I Am',
   paragraphs: [
-    "I'm a Final-Semester Software Engineering student at The University of Lahore, focused on Building Backend Systems and Automation Tools with Python. I work across a Multi-Language stack - Python, JavaScript, Java, C++, and PHP — using frameworks like Flask, FastAPI, and Laravel to ship scalable, production-ready applications.",
-    "I've reverse-engineered private APIs and built production systems that run reliably at scale, including a Discord bot that monitors Upwork's job market with sub-5s latency and 100+ hours of stable uptime — cutting manual workflows down by ~80% through automation. I manage full-cycle data pipelines, from web scraping with HTTPX/Selenium to relational database design in SQLite, SQL, and MySQL.",
-    "Currently pursuing my BS in Software Engineering at the University of Lahore, I'm shipping my Final Year Project — an AI-driven vehicle verification and surveillance platform using React, Node.js, OpenCV, and TensorFlow — while expanding into Docker, CI/CD, and cloud fundamentals. I'm passionate about robust backend architecture, automation, and AI-powered applications that solve real-world problems, and I'm open to full-time Software Engineer roles.",
+    "I'm a full-stack software engineer based in Lahore with 3+ years of experience delivering business applications, ERP systems, API integrations, and AI-enabled products. I've worked with US-based and distributed teams across TypeScript, React, Next.js, Angular, Node.js, and Python. I ship software that holds up in production.",
+    "My recent work spans four finance modules for Aster ERP using Angular, NgRx, and RxJS; an AI-assisted email operations product (Lizz) built with Next.js, Prisma, Redis, and BullMQ; and a live Vapi voice agent that automates hospital appointment booking. I care about clean architecture, event-driven integrations, and concurrency-safe workflows.",
+    "Earlier, I built modules across six business areas of Meridian ERP and engineered Commerce Sync, an event-driven Shopify and WooCommerce integration with multi-warehouse inventory reservations. I'm now open to full-time remote software engineering roles, with overlap for UK and US time zones.",
   ],
-  profileImage: '/profile-placeholder.svg',
+  recruiterHighlights: [
+    '3+ years delivering production software across ERP, e-commerce, and AI products.',
+    'Built a live AI voice agent that automates hospital appointment booking.',
+    'Client contracts extended at Parallax Labs, Bitbash, and MXT Solutions.',
+  ],
+  profileImage: '/profile-pic.jpeg',
   resumeUrl: '/resume/Abdullah_Saleem_CV.pdf',
   highlights: [
-    { label: 'Internships', value: 'Parallax Labs & BitBash' },
+    { label: 'Experience', value: 'NeuralHub, Parallax Labs & more' },
   ],
   facts: [
     { label: 'Location', value: 'Lahore, Pakistan' },
@@ -83,17 +89,17 @@ export const aboutData = {
     { label: 'Email', value: 'iamabdullahsaleem1@gmail.com' },
     { label: 'Phone', value: '+92 325 9733970' },
     { label: 'Portfolio', value: 'abdullahsaleem.vercel.app' },
-    { label: 'Status', value: 'Open to roles' },
+    { label: 'Status', value: 'Open to full-time remote' },
   ],
   keySkills: [
+    'TypeScript',
+    'React',
+    'Next.js',
+    'Node.js',
+    'Angular',
     'Python',
-    'Laravel',
-    'Flask',
-    'REST APIs',
-    'GraphQL',
-    'Web Scraping',
-    'AI/ML',
-    'Automation',
+    'PostgreSQL',
+    'AI Integration',
   ],
 };
 
@@ -102,28 +108,71 @@ export const skillsData = {
   categories: [
     {
       name: 'Languages',
-      proficiency: 80,
-      skills: ['Python', 'JavaScript', 'PHP', 'Java', 'C / C++', 'HTML5 / CSS3'],
+      proficiency: 90,
+      skills: ['TypeScript', 'JavaScript', 'Python', 'SQL'],
     },
     {
-      name: 'Frameworks',
-      proficiency: 80,
-      skills: ['Laravel', 'Flask', 'React.js', 'Node.js', 'Express.js', 'Tailwind CSS', 'Bootstrap'],
+      name: 'Frontend',
+      proficiency: 90,
+      skills: ['React', 'Next.js', 'Angular', 'Vite', 'NgRx', 'RxJS', 'Tailwind CSS'],
+    },
+    {
+      name: 'Backend & Integrations',
+      proficiency: 88,
+      skills: [
+        'Node.js',
+        'Express',
+        'Flask',
+        'Fastify',
+        'REST APIs',
+        'Webhooks',
+        'Prisma',
+        'BullMQ',
+        'n8n',
+      ],
     },
     {
       name: 'Databases',
-      proficiency: 90,
-      skills: ['MySQL', 'SQLite', 'MongoDB'],
-    },
-    {
-      name: 'AI / ML',
-      proficiency: 75,
-      skills: ['OpenCV', 'TensorFlow', 'NumPy', 'Pandas', 'Matplotlib',],
-    },
-    {
-      name: 'Tools & APIs',
       proficiency: 85,
-      skills: ['Git / GitHub', 'Postman', 'REST API', 'GraphQL', 'Selenium', 'Discord API'],
+      skills: ['PostgreSQL', 'MySQL', 'Redis'],
+    },
+    {
+      name: 'AI',
+      proficiency: 80,
+      skills: ['Vapi', 'OpenAI API', 'Gemini API', 'LLM Workflows', 'Human-in-the-loop'],
+    },
+    {
+      name: 'Testing & Delivery',
+      proficiency: 82,
+      skills: [
+        'Vitest',
+        'Playwright',
+        'Selenium',
+        'Jasmine',
+        'Karma',
+        'GitHub Actions',
+        'Docker',
+      ],
+    },
+    {
+      name: 'Cloud & DevOps',
+      proficiency: 78,
+      skills: [
+        'AWS',
+        'Google Cloud',
+        'Vercel',
+        'Netlify',
+        'Render',
+        'Railway',
+        'Linux',
+        'Docker Compose',
+        'CI/CD',
+      ],
+    },
+    {
+      name: 'Collaboration',
+      proficiency: 90,
+      skills: ['Jira', 'Slack', 'GitHub'],
     },
   ],
 };
@@ -141,36 +190,78 @@ type ExperienceItem = {
 
 export const experienceData: ExperienceItem[] = [
   {
-    company: 'Parallax Labs',
-    position: 'Backend Developer Intern',
+    company: 'NeuralHub',
+    position: 'AI Engineer',
     description:
-      'Working remotely on the Distributed Inventory & Order Management System — a production-grade FastAPI backend with Domain-Driven Design, event-driven processing, and containerized infrastructure.',
+      'Building and deploying AI voice agents for healthcare clients on a two-engineer team, turning inbound calls into automated appointment bookings.',
     bullets: [
-      'Developing the Distributed Inventory & Order Management System with a production-grade FastAPI backend following Domain-Driven Design principles.',
-      'Building an event-driven order processing pipeline with CQRS, Redis rate limiting, and distributed tracing.',
-      'Implementing a from-scratch OAuth2.0/JWT authorization server and containerizing the system with Docker Compose.',
+      'Built and deployed a live Vapi-powered voice agent for a hospital client, automating inbound calls and appointment booking from initial conversation to confirmation.',
+      'Designed the call workflow and collaborated in a two-engineer team to deliver automated bookings without manual staff involvement.',
     ],
-    startDate: '2026-01-01',
+    startDate: '2026-09-01',
     endDate: '',
     current: true,
-    location: 'Remote',
+    location: 'Remote · US',
   },
   {
-    company: 'BitBash',
-    position: 'Software Engineer Intern',
+    company: 'Parallax Labs',
+    position: 'Full Stack Software Engineer',
     description:
-      'Worked on automation tools, data pipelines, and web scraping systems in an agile environment with senior developers.',
+      'Delivered finance and ERP functionality for Aster ERP as a full-stack engineer on a remote contract that was extended.',
     bullets: [
-      'Automated 3 internal data workflows in Python, cutting manual processing time by ~70% and eliminating data entry errors.',
-      'Built a hybrid scraper (HTTPX + SeleniumBase) achieving 100–200ms response times, sustaining 100+ hours of continuous uptime.',
-      'Architected modular notification systems by integrating third-party APIs (Discord) for real-time alerts.',
-      'Implemented persistent storage using SQLite for data deduplication and historical records.',
-      'Collaborated with senior developers following best practices for code maintainability and scalability.',
+      'Developed four finance modules for Aster ERP using Angular, TypeScript, NgRx, and RxJS: payment vouchers, general ledger, trial balance, and chart of accounts.',
+      'Built frontend and backend functionality for Aster ERP finance workflows, including filtering, pagination, form validation, draft editing, and reconciliation previews.',
+      'Set up automated frontend quality checks using Jasmine/Karma, TypeScript type checking, linting, and build verification.',
     ],
-    startDate: '2026-03-01',
-    endDate: '2026-04-30',
+    startDate: '2026-01-01',
+    endDate: '2026-09-30',
     current: false,
-    location: 'DHA Rahbar, Lahore',
+    location: 'Remote · Contract',
+  },
+  {
+    company: 'Bitbash',
+    position: 'Full Stack & AI Engineer',
+    description:
+      'Built Lizz, an AI-assisted email operations product, across the frontend, backend, and AI workflow layer during a six-month contract plus extension.',
+    bullets: [
+      'Built Lizz, an AI-assisted email operations product in Next.js, React, and TypeScript that classifies messages and drafts replies for human approval before sending.',
+      'Developed backend processing with Prisma, Redis, BullMQ, and Zod, integrating model APIs while enforcing review of AI-generated replies.',
+      'Wrote Vitest and Playwright tests and delivered inventory management features with backend-driven updates.',
+    ],
+    startDate: '2025-03-01',
+    endDate: '2025-09-30',
+    current: false,
+    location: 'Lahore, Pakistan · Hybrid',
+  },
+  {
+    company: 'MXT Solutions',
+    position: 'Full Stack Developer & Automation Engineer',
+    description:
+      'Built ERP modules and an event-driven commerce integration across a six-month onsite contract plus extension.',
+    bullets: [
+      'Developed modules across six business areas of Meridian ERP: sales, purchasing, inventory, CRM, payroll, and accounting, using React, Vite, Node.js, Express, and Prisma.',
+      'Implemented role-based access, server-side validation, and audit trails for business operations.',
+      'Engineered Commerce Sync, integrating Shopify and WooCommerce webhooks with PostgreSQL inventory reservations, Shippo shipping quotes, and Slack alerts across 13 n8n workflows.',
+      'Designed concurrency-safe inventory reservations across multiple warehouses, including webhook validation and failure handling; added API, integration, and browser tests in GitHub Actions.',
+    ],
+    startDate: '2024-04-01',
+    endDate: '2024-10-31',
+    current: false,
+    location: 'Lahore, Pakistan · Onsite',
+  },
+  {
+    company: 'Inceptech Solutions',
+    position: 'Full Stack Developer',
+    description:
+      'Built Python/Flask REST APIs and booking interfaces for e-commerce, bookstore, and travel applications.',
+    bullets: [
+      'Developed Python/Flask REST APIs for e-commerce and bookstore applications, covering catalog operations, authentication, input validation, and CRUD functionality.',
+      'Implemented trip-booking features and web interfaces for travel listings and reservations, delivering iterative improvements based on client requests.',
+    ],
+    startDate: '2023-02-01',
+    endDate: '2024-03-31',
+    current: false,
+    location: 'Lahore, Pakistan · Onsite',
   },
 ];
 
@@ -179,41 +270,41 @@ export const educationData = [
     institution: 'University of Lahore',
     degree: 'Bachelor of Science',
     field: 'Software Engineering',
-    startDate: '2023-02-01',
-    endDate: '2027-01-01',
-    current: true,
+    startDate: '2022-09-01',
+    endDate: '2026-07-31',
+    current: false,
     description:
-      'Maintained a 3.20 Cumulative GPA, achieving a peak 3.94 CGPA in latest coursework. Mastered core Software Engineering principles including SDLC methodologies, systems design, and database management. Developed technical proficiency through hands-on collaborative academic projects.',
+      'Completed a BS in Software Engineering with a focus on software design, database systems, and distributed application architecture. Built full-stack academic and client projects spanning e-commerce, ERP, and mobile marketplaces.',
   },
 ];
 
 export const projectsData = [
   {
-    title: 'Intelligent Vehicle Verification & Surveillance Platform',
+    title: 'Lizz: AI-Assisted Email Operations',
     description:
-      'AI-powered FYP achieving ~85% ANPR accuracy and 60+ FPS throughput. Features web dashboard (React.js), mobile app (React Native), Node.js/Express backend, and MongoDB database with real-time Socket.io alerts.',
-    status: 'FYP – In Progress',
-    stack: ['React.js', 'React Native', 'Node.js', 'MongoDB', 'OpenCV', 'TensorFlow', 'Python'],
-    image: '/projects/vehicle-identification.svg',
-    slug: 'smart-vehicle-identification',
-    githubUrl: 'https://github.com/abdullahsaleem1/IVVSP',
+      'AI-assisted email operations product that classifies incoming messages and drafts replies for human approval before sending. Built with Next.js, React, and TypeScript, with Prisma, Redis, BullMQ, and Zod on the backend and OpenAI and Gemini APIs for classification and drafting.',
+    status: 'Completed',
+    stack: ['Next.js', 'React', 'TypeScript', 'Prisma', 'Redis', 'BullMQ', 'OpenAI', 'Gemini'],
+    image: '/projects/lizz.svg',
+    slug: 'lizz',
+    githubUrl: 'https://github.com/abdullahsaleem1',
     liveUrl: '',
   },
   {
-    title: 'Upwork Discord Job Bot',
+    title: 'Commerce Sync: Event-Driven Commerce Integration',
     description:
-      'Reverse-engineered Upwork\'s private GraphQL API to build a Discord bot monitoring multiple job categories with sub-5s latency and zero duplicates via SQLite deduplication. Features hybrid architecture with 100+ hour stability.',
+      'Event-driven order and inventory integration syncing Shopify and WooCommerce with a PostgreSQL inventory system. Features multi-warehouse concurrency-safe reservations, Shippo shipping quotes, Slack alerts, and 13 n8n workflows.',
     status: 'Completed',
-    stack: ['Python', 'discord.py', 'Selenium', 'GraphQL', 'SQLite', 'Socket.io'],
-    image: '/projects/upwork-discord-bot.svg',
-    slug: 'upwork-discord-job-bot',
-    githubUrl: 'https://github.com/abdullahsaleem1/upwork-discord-bot',
+    stack: ['TypeScript', 'n8n', 'PostgreSQL', 'Fastify', 'Docker'],
+    image: '/projects/commerce-sync.svg',
+    slug: 'commerce-sync',
+    githubUrl: 'https://github.com/abdullahsaleem1',
     liveUrl: '',
   },
   {
     title: 'Distributed Inventory & Order Management System',
     description:
-      'Production-grade FastAPI backend with Domain-Driven Design, a from-scratch OAuth2.0/JWT authorization server, event-driven order processing, CQRS, Redis rate limiting, and distributed tracing — containerized with Docker Compose.',
+      'Production-grade FastAPI backend with Domain-Driven Design, a from-scratch OAuth2.0/JWT authorization server, event-driven order processing, CQRS, Redis rate limiting, and distributed tracing, containerized with Docker Compose.',
     status: 'In Progress',
     stack: ['Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy', 'OAuth2.0', 'JWT', 'Docker'],
     image: '/projects/inventory-order-system.svg',
@@ -222,7 +313,18 @@ export const projectsData = [
     liveUrl: '',
   },
   {
-    title: 'TailorConnect — Tailor & Designer Marketplace',
+    title: 'Smart Vehicle Identification System',
+    description:
+      'AI-powered vehicle detection and classification system built with Python, OpenCV, and TensorFlow. Achieved 92% accuracy on a 1,200-image test set with real-time inference.',
+    status: 'Academic Project',
+    stack: ['Python', 'OpenCV', 'TensorFlow', 'NumPy', 'Pandas'],
+    image: '/projects/vehicle-identification.svg',
+    slug: 'smart-vehicle-identification',
+    githubUrl: 'https://github.com/abdullahsaleem1/IVVSP',
+    liveUrl: '',
+  },
+  {
+    title: 'TailorConnect: Tailor & Designer Marketplace',
     description:
       'Mobile marketplace connecting customers with local tailors and designers. React Native (Expo) frontend with real-time chat and home visit bookings, powered by a Node.js/Express + MongoDB backend with Socket.io and JWT auth.',
     status: 'In Progress',
@@ -235,7 +337,7 @@ export const projectsData = [
   {
     title: 'Online Book Store E-Commerce Platform',
     description:
-      'Designed a normalized 9-entity relational schema (SQLAlchemy + Flask) with full order lifecycle — cart, checkout, review — with JWT-secured role-based access control and optimized query patterns.',
+      'Designed a normalized 9-entity relational schema (SQLAlchemy + Flask) with full order lifecycle (cart, checkout, review) plus JWT-secured role-based access control and optimized query patterns.',
     status: 'Completed',
     stack: ['Python', 'Flask', 'JWT Auth', 'SQLAlchemy', 'SQL'],
     image: '/projects/online-book-store.svg',
@@ -246,7 +348,7 @@ export const projectsData = [
   {
     title: 'Property Management System',
     description:
-      'Full-stack platform with Laravel 12 backend and responsive frontend. Implemented role-based access control (Admin, Agent, Client) with Sanctum auth, comprehensive CRUD operations, advanced search/filtering, and role-specific dashboards.',
+      'Full-stack platform with Laravel 12 backend and responsive frontend. Implemented role-based access control (Admin, Agent, Client) with Sanctum auth, comprehensive CRUD operations, advanced search and filtering, and role-specific dashboards.',
     status: 'Completed',
     stack: ['Laravel 12', 'PHP 8.2', 'MySQL', 'Eloquent ORM', 'Bootstrap', 'JavaScript'],
     image: '/projects/property-management.svg',
@@ -260,6 +362,8 @@ export const contactData = {
   title: 'Get in Touch',
   subtitle:
     "Have an opportunity, a question, or just want to chat? I'd love to hear from you.",
+  responseNote:
+    'Open to full-time remote roles with UK and US time-zone overlap. I usually reply within 24 hours.',
   email: 'iamabdullahsaleem1@gmail.com',
   phone: '+92 325 9733970',
   location: 'Lahore, Pakistan',

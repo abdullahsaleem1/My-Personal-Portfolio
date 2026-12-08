@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Poppins } from 'next/font/google';
 import Chatbot from '@/components/sections/Chatbot';
+import { personSchema, websiteSchema } from '@/lib/seo';
 import './globals.css';
 
 const poppins = Poppins({
@@ -12,43 +13,55 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL('https://abdullahsaleem.vercel.app'),
   title: {
-    default: 'Abdullah Saleem — Software Engineer',
+    default: 'Abdullah Saleem | Full Stack Software Engineer',
     template: '%s | Abdullah Saleem',
   },
   description:
-    'Software Engineer proficient in Python, PHP, Java, JavaScript, and C++. Expert in full-stack development with Laravel & Flask, AI-integrated automation systems, and web scraping pipelines. Based in Lahore, Pakistan.',
+    'Abdullah Saleem is a Full Stack Software Engineer with 3+ years of experience building business applications, ERP systems, API integrations, and AI-enabled products with TypeScript, React, Next.js, Angular, Node.js, and Python. Based in Lahore, Pakistan.',
+  applicationName: 'Abdullah Saleem Portfolio',
   keywords: [
     'Abdullah Saleem',
-    'Software Engineer Lahore',
-    'Python Developer',
-    'Laravel Developer',
-    'Full Stack Developer',
-    'Web Scraping',
-    'Automation Engineer',
-    'Flask Developer',
-    'AI ML Developer',
-    'University of Lahore',
+    'Abdullah Saleem portfolio',
+    'Abdullah Saleem software engineer',
+    'Full Stack Software Engineer',
+    'TypeScript Developer',
+    'React Developer',
+    'Next.js Developer',
+    'Node.js Developer',
+    'Angular Developer',
+    'AI Integration Engineer',
+    'ERP Systems',
+    'Lahore Pakistan',
   ],
-  authors: [{ name: 'Abdullah Saleem' }],
+  authors: [{ name: 'Abdullah Saleem', url: 'https://abdullahsaleem.vercel.app' }],
   creator: 'Abdullah Saleem',
+  publisher: 'Abdullah Saleem',
+  category: 'technology',
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
+  },
   openGraph: {
     type: 'website',
     locale: 'en_US',
     url: 'https://abdullahsaleem.vercel.app',
-    title: 'Abdullah Saleem — Software Engineer',
+    title: 'Abdullah Saleem | Full Stack Software Engineer',
     description:
-      'Software Engineer specializing in Python, Laravel, Flask, and AI-integrated automation systems.',
+      'Full Stack Software Engineer building business applications, ERP systems, integrations, and AI-enabled products with TypeScript, React, Node.js, and Python.',
     siteName: 'Abdullah Saleem Portfolio',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Abdullah Saleem — Software Engineer',
+    title: 'Abdullah Saleem | Full Stack Software Engineer',
     description:
-      'Software Engineer specializing in Python, Laravel, and automation systems.',
-  },
-  robots: {
-    index: true,
-    follow: true,
+      'Full Stack Software Engineer specializing in TypeScript, React, Node.js, and AI integration.',
   },
 };
 
@@ -60,6 +73,14 @@ export default function RootLayout({
   return (
     <html lang="en" className={poppins.variable}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        />
         {children}
         <Chatbot />
       </body>

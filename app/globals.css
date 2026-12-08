@@ -47,6 +47,7 @@ body {
   color: #666666;
   overflow-x: hidden;
   background: #ffffff;
+  hyphens: none;
 }
 
 section {

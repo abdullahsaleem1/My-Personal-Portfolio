@@ -5,11 +5,12 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { aboutData } from '@/lib/portfolio-data';
 import { FaDownload } from 'react-icons/fa';
+import { CheckCircle2 } from 'lucide-react';
 
 const stats = [
-  { value: '6+', label: 'Projects Completed' },
-  { value: '15+', label: 'Technologies' },
-  { value: '2', label: 'Internships' },
+  { value: '3+', label: 'Years Experience' },
+  { value: '20+', label: 'Technologies' },
+  { value: '5', label: 'Companies' },
 ];
 
 export default function Profile() {
@@ -31,17 +32,17 @@ export default function Profile() {
               <div className="relative h-[440px] sm:h-[500px] w-full overflow-hidden rounded-xl bg-[#191919] flex items-center justify-center">
                 <Image
                   src="/profile-pic.jpeg"
-                  alt="Abdullah Saleem"
-                  width={460}
-                  height={500}
-                  className="w-full h-full object-cover object-[center_top]"
+                  alt="Abdullah Saleem, Full Stack Software Engineer"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 420px"
+                  className="object-cover object-[center_top]"
                   priority
                 />
               </div>
               <div className="absolute -bottom-8 left-6 bg-white rounded-lg shadow-xl border border-gray-100 px-6 py-4">
-                <p className="text-clark-gold-dark font-black text-3xl leading-none">1+</p>
+                <p className="text-clark-gold-dark font-black text-3xl leading-none">3+</p>
                 <p className="text-xs font-semibold uppercase tracking-wider text-gray-500 mt-1">
-                  Year of Experience
+                  Years of Experience
                 </p>
               </div>
             </div>
@@ -53,7 +54,7 @@ export default function Profile() {
               <span className="big-word">About</span>
               <h2 className="title">About Me</h2>
               <p className="text-sm sm:text-base text-gray-500 mt-4 leading-relaxed max-w-xl">
-                Backend Engineer building automation systems and full-stack applications.
+                Full-stack engineer building business applications, ERP systems, and AI-enabled products.
               </p>
             </div>
 
@@ -85,6 +86,21 @@ export default function Profile() {
                   {skill}
                 </span>
               ))}
+            </div>
+
+            {/* Recruiter highlights */}
+            <div className="mt-8 rounded-xl border border-clark-gold/25 bg-clark-gold/5 p-5">
+              <p className="text-xs font-bold uppercase tracking-[2px] text-clark-gold-dark mb-3">
+                Why hire me
+              </p>
+              <ul className="space-y-2.5 list-none pl-0">
+                {aboutData.recruiterHighlights.map((highlight) => (
+                  <li key={highlight} className="flex items-start gap-2.5 text-sm text-gray-600">
+                    <CheckCircle2 className="w-4 h-4 mt-0.5 shrink-0 text-clark-gold-dark" />
+                    <span className="text-justify">{highlight}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             {/* Stats band */}

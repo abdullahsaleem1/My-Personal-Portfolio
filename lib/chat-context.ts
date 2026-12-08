@@ -35,7 +35,7 @@ function buildPortfolioContext(): string {
   const lines: string[] = [];
 
   lines.push(
-    `PROFILE: ${heroData.name} — ${heroData.role}. ${aboutData.paragraphs.join(' ')}`
+    `PROFILE: ${heroData.name}, ${heroData.role}. ${aboutData.paragraphs.join(' ')}`
   );
   lines.push(
     `FACTS: ${aboutData.facts.map((fact) => `${fact.label}: ${fact.value}`).join(' | ')}`
@@ -51,7 +51,7 @@ function buildPortfolioContext(): string {
       job.current ? 'Present' : formatDate(job.endDate ?? '')
     }`;
     return [
-      `- ${job.company} — ${job.position} (${period}, ${job.location ?? 'Remote'})`,
+      `- ${job.company}: ${job.position} (${period}, ${job.location ?? 'Remote'})`,
       `  ${job.description}`,
       ...(job.bullets?.map((bullet) => `  * ${bullet}`) ?? []),
     ].join('\n');
@@ -75,7 +75,7 @@ function buildPortfolioContext(): string {
     ]
       .filter(Boolean)
       .join(', ');
-    return `- ${project.title} [${project.status}] — ${project.description} Stack: ${project.stack.join(', ')}${links ? `. ${links}` : ''}`;
+    return `- ${project.title} [${project.status}]: ${project.description} Stack: ${project.stack.join(', ')}${links ? `. ${links}` : ''}`;
   });
   lines.push(`PROJECTS:\n${projectLines.join('\n')}`);
 

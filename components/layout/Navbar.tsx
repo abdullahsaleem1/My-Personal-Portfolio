@@ -94,6 +94,14 @@ export default function Navbar() {
             ))}
           </ul>
 
+          {/* Desktop Hire CTA */}
+          <Link
+            href="/#contact"
+            className="hidden lg:inline-flex items-center justify-center rounded-full bg-clark-gold px-5 py-2.5 text-sm font-semibold uppercase tracking-[2px] text-black no-underline transition-colors duration-300 hover:bg-clark-gold-dark"
+          >
+            Hire me
+          </Link>
+
           {/* Mobile menu button */}
           <div className="lg:hidden">
             <button
@@ -145,6 +153,13 @@ export default function Navbar() {
                   </a>
                 ))}
               </div>
+              <Link
+                href="/#contact"
+                onClick={() => setMobileMenuOpen(false)}
+                className="mt-2 block rounded-lg bg-clark-gold px-4 py-3 text-center font-semibold uppercase tracking-[2px] text-sm text-black no-underline"
+              >
+                Hire me
+              </Link>
             </motion.div>
           )}
         </AnimatePresence>
