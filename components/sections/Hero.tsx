@@ -18,7 +18,7 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 
 const informationSummaryData = [
   { id: 1, title: 'Years Experience', description: '3+' },
-  { id: 2, title: 'Projects Shipped', description: '6+' },
+  { id: 2, title: 'Projects Shipped', description: '20+' },
   { id: 3, title: 'Technologies', description: '20+' },
 ];
 

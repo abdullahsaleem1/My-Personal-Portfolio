@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import Contact from '@/components/sections/Contact';
+import { contactPageSchema } from '@/lib/seo';
 
 export const metadata: Metadata = {
   title: 'Contact',
@@ -13,6 +14,10 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageSchema) }}
+      />
       <Navbar />
       <main className="pt-24">
         <h1 className="sr-only">Contact Abdullah Saleem</h1>

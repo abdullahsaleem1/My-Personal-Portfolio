@@ -77,6 +77,40 @@ export const profilePageSchema = {
   '@id': `${SITE_URL}/#profile`,
   url: SITE_URL,
   name: `${PERSON_NAME} | ${PERSON_ROLE}`,
+  inLanguage: 'en',
+  isPartOf: { '@id': `${SITE_URL}/#website` },
+  mainEntity: { '@id': `${SITE_URL}/#person` },
+};
+
+export const aboutPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  '@id': `${SITE_URL}/about#page`,
+  url: `${SITE_URL}/about`,
+  name: `About ${PERSON_NAME}`,
+  inLanguage: 'en',
+  isPartOf: { '@id': `${SITE_URL}/#website` },
+  mainEntity: { '@id': `${SITE_URL}/#person` },
+};
+
+export const projectsPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  '@id': `${SITE_URL}/projects#page`,
+  url: `${SITE_URL}/projects`,
+  name: `Projects by ${PERSON_NAME}`,
+  inLanguage: 'en',
+  isPartOf: { '@id': `${SITE_URL}/#website` },
+  about: { '@id': `${SITE_URL}/#person` },
+};
+
+export const contactPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ContactPage',
+  '@id': `${SITE_URL}/contact#page`,
+  url: `${SITE_URL}/contact`,
+  name: `Contact ${PERSON_NAME}`,
+  inLanguage: 'en',
   isPartOf: { '@id': `${SITE_URL}/#website` },
   mainEntity: { '@id': `${SITE_URL}/#person` },
 };

@@ -37,6 +37,9 @@ export const metadata: Metadata = {
   creator: 'Abdullah Saleem',
   publisher: 'Abdullah Saleem',
   category: 'technology',
+  ...(process.env.GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
+    : {}),
   robots: {
     index: true,
     follow: true,
